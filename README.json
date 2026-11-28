@@ -19,7 +19,7 @@
             "open_issues": 233,
             "owner": "vimwiki",
             "repo": "vimwiki",
-            "stars": 9524,
+            "stars": 9523,
             "topics": [
               "hacktoberfest",
               "personal-organizer",
@@ -76,7 +76,7 @@
             "open_issues": 79,
             "owner": "junegunn",
             "repo": "goyo.vim",
-            "stars": 4688,
+            "stars": 4689,
             "topics": [
               "goyo",
               "vim"
@@ -842,7 +842,7 @@
             "open_issues": 14,
             "owner": "mhinz",
             "repo": "vim-galore",
-            "stars": 18067,
+            "stars": 18071,
             "topics": [
               "awesome",
               "awesome-list",
@@ -888,7 +888,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:25:34.907Z",
+    "last_updated": "2026-11-28T22:43:14.242Z",
     "original_repository_info": {
       "archived": false,
       "description": ":memo: An awesome-ish list of vim for writers",
