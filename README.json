@@ -680,7 +680,7 @@
             "open_issues": 1,
             "owner": "mcchrish",
             "repo": "vim-no-color-collections",
-            "stars": 1082,
+            "stars": 1080,
             "topics": [
               "color-scheme",
               "dark-theme",
@@ -888,7 +888,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:43:14.242Z",
+    "last_updated": "2026-11-29T23:02:18.971Z",
     "original_repository_info": {
       "archived": false,
       "description": ":memo: An awesome-ish list of vim for writers",
